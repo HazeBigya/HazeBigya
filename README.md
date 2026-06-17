@@ -1,86 +1,111 @@
-### 👋 Hi, I'm **Bigya Tuladhar**  
-**Senior FullStack Developer | Cloud Technologies | User Experience | Team Leadership**  
-📍 Kathmandu, Nepal  
-📧 bigyatuladhar07@gmail.com  
-🌐 **[Bigya Tuladhar Portfolio](https://bigya.com.np/)** 
-🔗 [LinkedIn](https://www.linkedin.com/in/bigya-tuladhar/)  
+<div align="center">
 
----
+<!-- Typing banner -->
+<a href="https://bigya.com.np/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=Senior+Full-Stack+%26+Cloud+Developer;AI+Agents+%7C+RAG+Systems+%7C+AWS+Bedrock;Real-Time+Systems+%7C+Live+Streaming+at+Scale" alt="Typing SVG" />
+</a>
 
-### 🚀 About Me
-🌟 Dynamic and skilled **Senior FullStack Developer** with extensive experience in **cloud technologies** and full software development life cycle. Passionate about delivering **high-quality, innovative solutions** that enhance **user experiences** and drive efficiency. With a strong background in **team leadership**, I have optimized complex systems, streamlined processes, and led teams to successful project deliveries.
+Hi, I'm Bigya Tuladhar 👋
 
----
+Building AI-powered, real-time products for live enterprise events
 
-### 🔥 Skills & Technologies
+[!Portfolio](https://bigya.com.np/)
+[!LinkedIn](https://www.linkedin.com/in/bigya-tuladhar/)
+[!Email](mailto:bigyatuladhar07@gmail.com)
 
-#### **Languages & Frameworks**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat&logo=jquery&logoColor=white)
+</div>
 
-#### **Cloud & DevOps**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
-![EC2](https://img.shields.io/badge/AWS%20EC2-FF9900?style=flat&logo=amazonec2&logoColor=white)
-![S3](https://img.shields.io/badge/AWS%20S3-569A31?style=flat&logo=amazons3&logoColor=white)
-![Lambda](https://img.shields.io/badge/AWS%20Lambda-FF9900?style=flat&logo=awslambda&logoColor=white)
-![IoT](https://img.shields.io/badge/AWS%20IoT-FF9900?style=flat&logo=amazonaws&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
-![Heroku](https://img.shields.io/badge/Heroku-430098?style=flat&logo=heroku&logoColor=white)
+***
+<img align="right" width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HazeBigya&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
 
-#### **Databases**
-![DynamoDB](https://img.shields.io/badge/AWS%20DynamoDB-4053D6?style=flat&logo=amazondynamodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![IndexedDB](https://img.shields.io/badge/IndexedDB-FF9900?style=flat&logo=googlechrome&logoColor=white)
+🧠 About
 
-#### **Tools & Platforms**
-![Cordova](https://img.shields.io/badge/Cordova-E8E8E8?style=flat&logo=apachecordova&logoColor=black)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
-![GoDaddy](https://img.shields.io/badge/GoDaddy-1B1B1B?style=flat&logo=godaddy&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat&logo=trello&logoColor=white)
+8+ years architecting full-stack systems. I specialize in generative AI (AI agents, RAG pipelines, AI assistants), ultra-low-latency livestreaming, real-time interactive systems, and AWS cost optimization.
 
----
+Currently building moderator and audience tools for large-scale live events at Nova Dynamic Media.
 
-### 🏆 Key Achievements
-✅ **Enhanced Media Streaming**: Improved video quality for **1000+ videos** using AWS Media Convert.  
-✅ **Low-Latency Live Streaming**: Implemented IVS real-time streaming **(0.3ms latency)** for enhanced user interaction.  
-✅ **Real-Time Event Control**: Leveraged IoT Core for **dynamic event interaction** and control.  
-✅ **Scalable CMS & E-Commerce Solutions**: Developed a **custom CMS** managing multiple services and e-commerce platforms.  
-✅ **Optimized Query Performance**: Reduced query time to **0.7 secs** for large datasets using IndexedDB.  
-✅ **Team Performance Optimization**: Managed **5-8 developers**, successfully delivering **5+ projects**.  
+🤖 Building RAG systems & AI agents on AWS Bedrock
+⚡ Real-time interaction at scale with AppSync + GraphQL
+🎥 Ultra-low-latency streaming with Amazon IVS
+💰 Cut AWS spend ~40% through pragmatic architecture
+📍 Based in Kathmandu, Nepal
 
----
+<br clear="right"/>
 
-### 📚 Projects & References
-🌐 **[Nova Dynamic Media](https://novaweblive.com/)**  
-🌐 **[Upaya Business Solutions](https://ubs.com.np/)**  
-🌐 **[Crystal Academy](https://crystalacademy.org/)**  
-🌐 **[WorkItPT](https://workitpt.goswivt.com/)**  
-🌐 **[Upaya Logistics](https://upaya.com.np/)**   
-🌐 **[Aitken Vanson](https://aitkenvanson.com/)**  
+***
+🚀 What I Build
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 📈 GitHub Stats  
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HazeBigya&theme=radical" alt="GitHub Profile Summary" width="48%" />  
+🤖 AI Agents & RAG
+RAG pipelines on AWS Bedrock over vector knowledge bases — powering moderator copilots, live & post-event chatbots, livestream summarization, and plain-language metric agents.
 
-### 🧑‍💻 Top Languages  
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HazeBigya&layout=compact&theme=radical" alt="Top Languages" width="48%" />
+</td>
+<td width="50%" valign="top">
 
----
+⚡ Real-Time Interaction
+Live Q&A, polls, surveys & quizzes on AWS AppSync + GraphQL + DynamoDB, serving large concurrent audiences across 50+ productions.
 
-### 💬 Let's Connect!
-💼 **LinkedIn**: [Bigya Tuladhar](https://www.linkedin.com/in/bigya-tuladhar/)  
-📧 **Email**: bigyatuladhar07@gmail.com  
-🌐 **Website**: [Bigya Tuladhar](https://bigya.com.np/)  
-🚀 Open to **collaborations** and **exciting opportunities**!  
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-![Visitor Count](https://komarev.com/ghpvc/?username=HazeBigya&color=blue&style=flat-square)
+🎥 Low-Latency Video
+Amazon IVS real-time streaming (~0.3ms) and adaptive HLS delivery with token-based encryption.
+
+</td>
+<td width="50%" valign="top">
+
+☁️ Cloud & Cost Optimization
+Serverless architecture, CI/CD with AWS CodeBuild, and ~40% cost reduction via Graviton, right-sizing, and capacity tuning.
+
+</td>
+</tr>
+</table>
+
+***
+🛠️ Tech Stack
+
+AI & Machine Learning
+![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900)![RAG](https://img.shields.io/badge/RAG-A855F7?style=flat-square)![AI Agents](https://img.shields.io/badge/AI_Agents-7C3AED?style=flat-square)![Vector DBs](https://img.shields.io/badge/Vector_Databases-4053D6?style=flat-square)![LLMs](https://img.shields.io/badge/LLMs_(Claude)-D97757?style=flat-square)
+Languages
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+Cloud & Serverless
+![AWS Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)![AppSync](https://img.shields.io/badge/AppSync-E535AB?style=flat-square&logo=awsamplify&logoColor=white)![Step Functions](https://img.shields.io/badge/Step_Functions-FF4F8B?style=flat-square&logo=amazonaws&logoColor=white)![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white)![S3](https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white)![IVS](https://img.shields.io/badge/IVS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)![CloudFront](https://img.shields.io/badge/CloudFront-8C4FFF?style=flat-square&logo=amazoncloudfront&logoColor=white)![Athena](https://img.shields.io/badge/Athena-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+Frontend & Mobile
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+DevOps & Databases
+![AWS CodeBuild](https://img.shields.io/badge/CodeBuild-FF9900?style=flat-square&logo=awscodebuild&logoColor=white)![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)![Redis](https://img.shields.io/badge/Redis_/_Valkey-DC382D?style=flat-square&logo=redis&logoColor=white)![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+***
+📊 GitHub Stats
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=HazeBigya&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=A855F7" alt="GitHub Stats" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=HazeBigya&theme=tokyonight&hide_border=true&background=0D1117&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" alt="GitHub Streak" />
+
+</div>
+
+***
+💼 Selected Work
+
+Project	Description
+AI Moderator Copilot	RAG system on AWS Bedrock generating, grouping & answering audience questions live
+Mission Control	Unified moderator dashboard for live interaction, moderation & reporting
+Real-Time Backend	Migrated live Q&A/polls/surveys from IoT Core/MQTT to AppSync + GraphQL for scale
+Telemetry Pipeline	Kinesis Firehose to S3 + Redis/Valkey for live stats, processed via Glue + Athena
+	<div align="center">
+
+[!Portfolio](https://bigya.com.np/)
+
+</div>
+
+***
+<div align="center">
+
+Open to collaborations and senior Full-Stack / Cloud / AI roles
+
+</div>
